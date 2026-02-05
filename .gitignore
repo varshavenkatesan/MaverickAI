@@ -1,0 +1,31 @@
+# System
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Backend
+backend/maverick.db
+backend/*.db
+backend/logs/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.DS_Store
+frontend/*.log
+
+# n8n
+n8n/.n8n/

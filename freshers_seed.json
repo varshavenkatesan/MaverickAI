@@ -1,0 +1,402 @@
+[
+  {
+    "full_name": "Daniel Fischer MD",
+    "email": "youngkristi@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-19",
+    "risk_score": 0.32919217726927363
+  },
+  {
+    "full_name": "Michele Matthews",
+    "email": "dean21@example.org",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-17",
+    "risk_score": 0.12327477490287758
+  },
+  {
+    "full_name": "Scott Serrano",
+    "email": "jeffhawkins@example.net",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-02-02",
+    "risk_score": 0.2648986116411508
+  },
+  {
+    "full_name": "Walter Rangel",
+    "email": "dianefritz@example.net",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-21",
+    "risk_score": 0.34626601612762037
+  },
+  {
+    "full_name": "Daniel Murphy",
+    "email": "diana83@example.net",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-02-02",
+    "risk_score": 0.04301297831088674
+  },
+  {
+    "full_name": "Courtney Fisher",
+    "email": "tylerburch@example.net",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-18",
+    "risk_score": 0.06940355469233905
+  },
+  {
+    "full_name": "Curtis Garza",
+    "email": "qbarnes@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-16",
+    "risk_score": 0.293434737540559
+  },
+  {
+    "full_name": "David Pratt",
+    "email": "dustin45@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-22",
+    "risk_score": 0.1824612694067262
+  },
+  {
+    "full_name": "Loretta Gill",
+    "email": "karahines@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-02-02",
+    "risk_score": 0.3504627241553138
+  },
+  {
+    "full_name": "David Mcgrath",
+    "email": "phillipsjennifer@example.net",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-02-02",
+    "risk_score": 0.18412222202905193
+  },
+  {
+    "full_name": "Kaitlyn Carroll",
+    "email": "richardsonrobert@example.net",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-25",
+    "risk_score": 0.030995979551429687
+  },
+  {
+    "full_name": "Rachel Smith",
+    "email": "dchambers@example.com",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-27",
+    "risk_score": 0.397809810150395
+  },
+  {
+    "full_name": "Stephen Schroeder",
+    "email": "rspencer@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-07",
+    "risk_score": 0.06378037525053498
+  },
+  {
+    "full_name": "Lisa James",
+    "email": "austinbarber@example.org",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-10",
+    "risk_score": 0.05030821428232479
+  },
+  {
+    "full_name": "Jeffery Johnson",
+    "email": "darrell52@example.net",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-13",
+    "risk_score": 0.4336045531370562
+  },
+  {
+    "full_name": "Michelle Payne",
+    "email": "aanderson@example.net",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-08",
+    "risk_score": 0.22189060260476867
+  },
+  {
+    "full_name": "Jesus Pace",
+    "email": "kevinrobertson@example.org",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-08",
+    "risk_score": 0.2102362191499369
+  },
+  {
+    "full_name": "Andrew Russell",
+    "email": "jeanne38@example.org",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-21",
+    "risk_score": 0.4179794194174587
+  },
+  {
+    "full_name": "David Branch",
+    "email": "dawsonwilliam@example.com",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-12",
+    "risk_score": 0.1504561489705189
+  },
+  {
+    "full_name": "Jonathan King",
+    "email": "emilygriffin@example.net",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-19",
+    "risk_score": 0.38806308544730167
+  },
+  {
+    "full_name": "Benjamin Shannon",
+    "email": "munozbruce@example.com",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-07",
+    "risk_score": 0.036369785059760296
+  },
+  {
+    "full_name": "Robert Garcia",
+    "email": "anthony73@example.com",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-16",
+    "risk_score": 0.3579078400672779
+  },
+  {
+    "full_name": "Douglas Castillo",
+    "email": "mark96@example.net",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-12",
+    "risk_score": 0.1642623097404291
+  },
+  {
+    "full_name": "Michael Benson",
+    "email": "kimreed@example.com",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-02-02",
+    "risk_score": 0.22568248849662353
+  },
+  {
+    "full_name": "Philip Lewis",
+    "email": "marcwalker@example.org",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-02-04",
+    "risk_score": 0.22498821008389047
+  },
+  {
+    "full_name": "Joel Stanton",
+    "email": "schroederraymond@example.org",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-14",
+    "risk_score": 0.48958185087253836
+  },
+  {
+    "full_name": "Paul Nelson",
+    "email": "jamesgilbert@example.net",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-13",
+    "risk_score": 0.2458189190714739
+  },
+  {
+    "full_name": "Barbara Morris",
+    "email": "michaelparsons@example.org",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-20",
+    "risk_score": 0.10126145109919488
+  },
+  {
+    "full_name": "Douglas Walker DVM",
+    "email": "arice@example.net",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-24",
+    "risk_score": 0.026397357560002166
+  },
+  {
+    "full_name": "Susan Wright",
+    "email": "pwilliams@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-07",
+    "risk_score": 0.4945108098742646
+  },
+  {
+    "full_name": "Christina Cruz",
+    "email": "maria74@example.com",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-30",
+    "risk_score": 0.395435673906293
+  },
+  {
+    "full_name": "Jeremiah Mills",
+    "email": "allison81@example.net",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-02-03",
+    "risk_score": 0.15146443580841484
+  },
+  {
+    "full_name": "William Mckinney",
+    "email": "pamelajohnston@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-11",
+    "risk_score": 0.4446486593495607
+  },
+  {
+    "full_name": "Patricia Cross",
+    "email": "michaelcarpenter@example.net",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-02-04",
+    "risk_score": 0.431279891929782
+  },
+  {
+    "full_name": "Andrew Johnson",
+    "email": "anthony04@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-13",
+    "risk_score": 0.48550475324839976
+  },
+  {
+    "full_name": "David Jones",
+    "email": "jennifer77@example.net",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-08",
+    "risk_score": 0.2726388655376456
+  },
+  {
+    "full_name": "Christine Thomas",
+    "email": "jamesnguyen@example.net",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-21",
+    "risk_score": 0.043236842698449296
+  },
+  {
+    "full_name": "Brandon Lee DVM",
+    "email": "peter97@example.net",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-29",
+    "risk_score": 0.09684837760218445
+  },
+  {
+    "full_name": "Joseph Salazar",
+    "email": "anthony29@example.com",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-11",
+    "risk_score": 0.4009388321165946
+  },
+  {
+    "full_name": "Michelle Hood",
+    "email": "tiffanyharrison@example.net",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-12",
+    "risk_score": 0.4262547002323035
+  },
+  {
+    "full_name": "Joe Williams",
+    "email": "david47@example.org",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-29",
+    "risk_score": 0.19919646593312168
+  },
+  {
+    "full_name": "Stephanie Walls",
+    "email": "gmatthews@example.org",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-21",
+    "risk_score": 0.08356161531203926
+  },
+  {
+    "full_name": "Heather Walters",
+    "email": "johnsonjohn@example.net",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-18",
+    "risk_score": 0.34907915757464864
+  },
+  {
+    "full_name": "Charles Johnson",
+    "email": "scott42@example.net",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-23",
+    "risk_score": 0.2432553873269141
+  },
+  {
+    "full_name": "Madison Durham",
+    "email": "bakertracy@example.com",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-27",
+    "risk_score": 0.2546086058776925
+  },
+  {
+    "full_name": "Patricia Bailey",
+    "email": "ronald36@example.com",
+    "department": "Cloud",
+    "role": "Trainee",
+    "joining_date": "2026-01-28",
+    "risk_score": 0.21948141404886873
+  },
+  {
+    "full_name": "Nicole Williams",
+    "email": "bonniestewart@example.com",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-07",
+    "risk_score": 0.25056883447762623
+  },
+  {
+    "full_name": "Jason Carroll",
+    "email": "peterholmes@example.org",
+    "department": "Data Science",
+    "role": "Trainee",
+    "joining_date": "2026-01-12",
+    "risk_score": 0.24291133122151043
+  },
+  {
+    "full_name": "Steve Thomas",
+    "email": "nwhitney@example.org",
+    "department": "Security",
+    "role": "Trainee",
+    "joining_date": "2026-01-16",
+    "risk_score": 0.32738494088292974
+  },
+  {
+    "full_name": "Jody Scott",
+    "email": "gregory70@example.net",
+    "department": "Engineering",
+    "role": "Trainee",
+    "joining_date": "2026-01-28",
+    "risk_score": 0.39265712578533224
+  }
+]

@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+langchain
+langchain-openai
+openai
+crewai
+requests
+pytest
+httpx
+Faker
